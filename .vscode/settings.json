@@ -1,4 +1,10 @@
 {
+    "C_Cpp.default.compilerPath": "${env:HOME}/miniforge3/bin/g++",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/**",
+        "${env:HOME}/miniforge3/targets/x86_64-linux/include",
+        "${env:HOME}/miniforge3/targets/x86_64-linux/include/cccl"
+    ],
     "python-envs.defaultEnvManager": "ms-python.python:conda",
     "python-envs.defaultPackageManager": "ms-python.python:conda",
     "python.analysis.enableTypeCheckingRecommendation": false,

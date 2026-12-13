@@ -1,3 +1,9 @@
 AGENTS.md
 /build/
 /reports/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+*.egg-info/
